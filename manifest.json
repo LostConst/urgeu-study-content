@@ -1,7 +1,7 @@
 {
  "format": 1,
- "contentVersion": 3,
- "publishedAt": "2026-11-28T22:20:00+03:00",
+ "contentVersion": 4,
+ "publishedAt": "2026-11-28T23:24:22+03:00",
  "minAppVersion": 4,
  "sections": [
   {
@@ -46,9 +46,9 @@
     },
     {
      "path": "docs/tgp-l5.json",
-     "sha256": "caac8cdda7c9f19965b0019825399367e65497c19480c6a382188f19f1cbc95a",
+     "sha256": "e817550fc233a0da0b00cdd1775c77fc725683373825a57acfb3ff918b2ffa1e",
      "size": 22250,
-     "url": "content/docs/tgp-l5-caac8cdd.json"
+     "url": "content/docs/tgp-l5-e817550f.json"
     },
     {
      "path": "docs/tgp-l6.json",
@@ -250,9 +250,9 @@
     },
     {
      "path": "docs/org-p.json",
-     "sha256": "933206587f1fefe8ac8a211bdf6b92300eae256b199ffbd3adcb8fa809586c22",
-     "size": 81247,
-     "url": "content/docs/org-p-93320658.json"
+     "sha256": "98edab6a4e6ee1a9238228e0c27bb5d8cfc9a5378f9233ea8b946266847ec1b8",
+     "size": 81299,
+     "url": "content/docs/org-p-98edab6a.json"
     }
    ]
   },
@@ -502,9 +502,9 @@
     },
     {
      "path": "docs/gp-l6.json",
-     "sha256": "c5b91426e43d4f1cd35a56d0b641cfb5310bfc9d0d07b7c6156cd7d90ec6058b",
-     "size": 59940,
-     "url": "content/docs/gp-l6-c5b91426.json"
+     "sha256": "96842695d8369f46b8071a4b2de48f62aa8e93a5c9d8630bdc0966d8e084b8ca",
+     "size": 61732,
+     "url": "content/docs/gp-l6-96842695.json"
     }
    ]
   },
@@ -616,5 +616,13 @@
     }
    ]
   }
- ]
+ ],
+ "app": {
+  "versionCode": 6,
+  "versionName": "1.4",
+  "url": "https://github.com/LostConst/urgeu-study-content/releases/download/app-v1.4/urgeu-study-1.4.apk",
+  "sha256": "84d079411fa76b0c229040eb783397c946b3b0aad1f44006c52601c89b374d20",
+  "size": 6562852,
+  "minVersionCode": 5
+ }
 }
