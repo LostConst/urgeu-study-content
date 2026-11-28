@@ -1,7 +1,7 @@
 {
  "format": 1,
- "contentVersion": 1,
- "publishedAt": "2026-11-28T22:00:00+03:00",
+ "contentVersion": 2,
+ "publishedAt": "2026-11-28T22:10:00+03:00",
  "minAppVersion": 4,
  "sections": [
   {
@@ -586,9 +586,9 @@
    "files": [
     {
      "path": "cards.json",
-     "sha256": "a6278538d8dee4d5162908bb9ed86eba048daba2e4c50f5acaf9d84307cde7db",
-     "size": 147202,
-     "url": "content/cards-a6278538.json"
+     "sha256": "e5ae71286cacd50cf1fa85afc3c2780346270557749af1f3f937b63734a0ba70",
+     "size": 147234,
+     "url": "content/cards-e5ae7128.json"
     }
    ]
   },
