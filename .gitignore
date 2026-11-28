@@ -1,0 +1,6 @@
+# ключи и служебные папки сюда не попадают
+*.key
+*.pem
+.publish-tmp/
+__pycache__/
+.DS_Store

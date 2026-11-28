@@ -1,0 +1,620 @@
+{
+ "format": 1,
+ "contentVersion": 1,
+ "publishedAt": "2026-11-28T22:00:00+03:00",
+ "minAppVersion": 4,
+ "sections": [
+  {
+   "id": "subjects",
+   "title": "Список предметов",
+   "files": [
+    {
+     "path": "subjects.json",
+     "sha256": "a62043190c880416d09e1f7d86eee0058344bb6b663cb88f489985f61b3b292b",
+     "size": 12584,
+     "url": "content/subjects-a6204319.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/tgp",
+   "title": "Конспекты: Теория государства и права",
+   "files": [
+    {
+     "path": "docs/tgp-l1.json",
+     "sha256": "f88933b973e4e1f8960ffb38637cb8338a1ff7809fb7544bec5988fe3a871bd7",
+     "size": 23933,
+     "url": "content/docs/tgp-l1-f88933b9.json"
+    },
+    {
+     "path": "docs/tgp-l2.json",
+     "sha256": "cc0ee625feea497e59b22cdf566bf315dc8a40304a608ae012f199b658d26297",
+     "size": 22219,
+     "url": "content/docs/tgp-l2-cc0ee625.json"
+    },
+    {
+     "path": "docs/tgp-l3.json",
+     "sha256": "46807eaa889d646baf65f8db9a075657b6338f566a6770cbdcdc9c5a0f61e571",
+     "size": 13831,
+     "url": "content/docs/tgp-l3-46807eaa.json"
+    },
+    {
+     "path": "docs/tgp-l4.json",
+     "sha256": "d64541f585183f61ef3d2e5463e49fcc6e72a4de68372dfcf04849dde7055ec2",
+     "size": 15302,
+     "url": "content/docs/tgp-l4-d64541f5.json"
+    },
+    {
+     "path": "docs/tgp-l5.json",
+     "sha256": "caac8cdda7c9f19965b0019825399367e65497c19480c6a382188f19f1cbc95a",
+     "size": 22250,
+     "url": "content/docs/tgp-l5-caac8cdd.json"
+    },
+    {
+     "path": "docs/tgp-l6.json",
+     "sha256": "f199d277cca25008b862276b6c3ee86d4e82a93cf3cabb081f391428018d21f0",
+     "size": 20392,
+     "url": "content/docs/tgp-l6-f199d277.json"
+    },
+    {
+     "path": "docs/tgp-l7.json",
+     "sha256": "7377b6a097e69f764b3811766e8e80b73709b044ff1a4d252b023686e10a0801",
+     "size": 20430,
+     "url": "content/docs/tgp-l7-7377b6a0.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/tgp",
+   "title": "Материалы к сессии: Теория государства и права",
+   "files": [
+    {
+     "path": "docs/tgp-a.json",
+     "sha256": "491fe7e523002b736c34e2d2f70aaaa944dab71fcd6f34b6db3781bee7515458",
+     "size": 117259,
+     "url": "content/docs/tgp-a-491fe7e5.json"
+    },
+    {
+     "path": "docs/tgp-p.json",
+     "sha256": "629d34cd44e59db6c99a79cb2a2a59651faa2f76d0e9179654108062c13abddc",
+     "size": 88585,
+     "url": "content/docs/tgp-p-629d34cd.json"
+    }
+   ]
+  },
+  {
+   "id": "images/tgp",
+   "title": "Рисунки: Теория государства и права",
+   "files": [
+    {
+     "path": "img/tgp-p-1.webp",
+     "sha256": "eee7cfde88b47539ec1cd4548f2725f57a62531513d2bb001bd3766e9383e5c6",
+     "size": 64090,
+     "url": "content/img/tgp-p-1-eee7cfde.webp"
+    },
+    {
+     "path": "img/tgp-p-2.webp",
+     "sha256": "306692a83e4135671645e40ab78464794acacdeaec70173e8d2553115d9cb58e",
+     "size": 80278,
+     "url": "content/img/tgp-p-2-306692a8.webp"
+    },
+    {
+     "path": "img/tgp-p-3.webp",
+     "sha256": "607810ec66e6364350175366da8bb354b86a005ef47bcd7cf1f4b2627f0bc96d",
+     "size": 70746,
+     "url": "content/img/tgp-p-3-607810ec.webp"
+    },
+    {
+     "path": "img/tgp-p-4.webp",
+     "sha256": "da2ef2a9ed6bc4fb58d668f5cd3d9897a7c5743d5061a8b5c2160da97d121b9f",
+     "size": 68276,
+     "url": "content/img/tgp-p-4-da2ef2a9.webp"
+    },
+    {
+     "path": "img/tgp-p-5.webp",
+     "sha256": "2b5f1d942f6475b79ad2eec3698d77bb83c07c1384a41cc39517d33a6a7f377c",
+     "size": 74582,
+     "url": "content/img/tgp-p-5-2b5f1d94.webp"
+    },
+    {
+     "path": "img/tgp-p-6.webp",
+     "sha256": "01d15aa642372314de6cfdb916e9aa9681964970c611324be90a956d26325723",
+     "size": 88258,
+     "url": "content/img/tgp-p-6-01d15aa6.webp"
+    }
+   ]
+  },
+  {
+   "id": "lectures/vvigo",
+   "title": "Конспекты: Взаимодействие власти и институтов гражданского общества",
+   "files": [
+    {
+     "path": "docs/vvigo-l1.json",
+     "sha256": "520de9e91c486a7160a5cc12ddcb1f21738fbe6578d54da075607923d6afe9f1",
+     "size": 60913,
+     "url": "content/docs/vvigo-l1-520de9e9.json"
+    },
+    {
+     "path": "docs/vvigo-l2.json",
+     "sha256": "57623a1d2a9f343ecc7778a2fcffd75b5b75b3a5295b5167b1eb5e3678f1c440",
+     "size": 48421,
+     "url": "content/docs/vvigo-l2-57623a1d.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/vvigo",
+   "title": "Материалы к сессии: Взаимодействие власти и институтов гражданского общества",
+   "files": [
+    {
+     "path": "docs/vvigo-a.json",
+     "sha256": "8a78159f7ac30e6662a2b7f8c9b13fcd11dd78ece7238f85c9b080cbed874062",
+     "size": 114866,
+     "url": "content/docs/vvigo-a-8a78159f.json"
+    },
+    {
+     "path": "docs/vvigo-p.json",
+     "sha256": "abe82d9cbb17f1a5b22304084a8fb9f7a067521b7722fe7a292c28d170c0ecfb",
+     "size": 40221,
+     "url": "content/docs/vvigo-p-abe82d9c.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/igpzs",
+   "title": "Конспекты: История государства и права зарубежных стран",
+   "files": [
+    {
+     "path": "docs/igpzs-l1.json",
+     "sha256": "f8288635c26ce828df62843478bf83cfed73b2671ac234c7aeb58764c54f5866",
+     "size": 36575,
+     "url": "content/docs/igpzs-l1-f8288635.json"
+    },
+    {
+     "path": "docs/igpzs-l2.json",
+     "sha256": "cde9421913151ae5c33cb375f98079ef830a5a0c09bd6d7f98f7bfb3cb1faece",
+     "size": 27184,
+     "url": "content/docs/igpzs-l2-cde94219.json"
+    },
+    {
+     "path": "docs/igpzs-l3.json",
+     "sha256": "9157b34d7a9fd361a6b5bb0f8294fc741f036be8e2457203a22bae3a023832e9",
+     "size": 34910,
+     "url": "content/docs/igpzs-l3-9157b34d.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/igpzs",
+   "title": "Материалы к сессии: История государства и права зарубежных стран",
+   "files": [
+    {
+     "path": "docs/igpzs-a.json",
+     "sha256": "68d0dd213c2cc811b5b590a2998725b2290bc36c3d71d5b28fe6cad0ef4a44c2",
+     "size": 244965,
+     "url": "content/docs/igpzs-a-68d0dd21.json"
+    },
+    {
+     "path": "docs/igpzs-p.json",
+     "sha256": "d53852c1bfbb1eaa5348121e1ad21f731c252ed122dca25720c0178a0b705ce5",
+     "size": 171091,
+     "url": "content/docs/igpzs-p-d53852c1.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/org",
+   "title": "Конспекты: Основы российской государственности",
+   "files": [
+    {
+     "path": "docs/org-l1.json",
+     "sha256": "bc0c91bd37645ec3c6e442ceaa8410d0f88ec24849554c6d031d5c28d95170cc",
+     "size": 28848,
+     "url": "content/docs/org-l1-bc0c91bd.json"
+    },
+    {
+     "path": "docs/org-l2.json",
+     "sha256": "fdc5c223df94d4a418cd46a2e86be95f99cb6303dd8d8ef204ca3b63d9d2082d",
+     "size": 36437,
+     "url": "content/docs/org-l2-fdc5c223.json"
+    },
+    {
+     "path": "docs/org-l3.json",
+     "sha256": "48d99d8fc4834e63e31ffce76aa592c5fca1b566899e0d98dfa7986f69b4042f",
+     "size": 43840,
+     "url": "content/docs/org-l3-48d99d8f.json"
+    },
+    {
+     "path": "docs/org-l4.json",
+     "sha256": "ae5925d1c96bea039cd52ea3e297e84cbd9154d41d6e7e250e2e6bafd759e1ad",
+     "size": 37575,
+     "url": "content/docs/org-l4-ae5925d1.json"
+    },
+    {
+     "path": "docs/org-l5.json",
+     "sha256": "57dc86c1632923de72dbec9ad0e9b97e05724a0eb6627b62f518e78c7844b453",
+     "size": 32840,
+     "url": "content/docs/org-l5-57dc86c1.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/org",
+   "title": "Материалы к сессии: Основы российской государственности",
+   "files": [
+    {
+     "path": "docs/org-a.json",
+     "sha256": "20522237e8a10164a0ca5674b0a1f678f067a800b38bdf21491a2aeaeb3c3671",
+     "size": 58484,
+     "url": "content/docs/org-a-20522237.json"
+    },
+    {
+     "path": "docs/org-p.json",
+     "sha256": "933206587f1fefe8ac8a211bdf6b92300eae256b199ffbd3adcb8fa809586c22",
+     "size": 81247,
+     "url": "content/docs/org-p-93320658.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/logic",
+   "title": "Материалы к сессии: Логика",
+   "files": [
+    {
+     "path": "docs/logic-a.json",
+     "sha256": "734f63701ca0d649646d672162a194bf3ff0339b499b18ecc2761a11779eb556",
+     "size": 146729,
+     "url": "content/docs/logic-a-734f6370.json"
+    },
+    {
+     "path": "docs/logic-p.json",
+     "sha256": "11c783bec9da9d4e17faa573f160cd4d2b9df06cd22d6d85d83190bc084f388a",
+     "size": 95692,
+     "url": "content/docs/logic-p-11c783be.json"
+    }
+   ]
+  },
+  {
+   "id": "images/logic",
+   "title": "Рисунки: Логика",
+   "files": [
+    {
+     "path": "img/logic-a-1.webp",
+     "sha256": "257d7986281cddc99abf0e6289d14064781d52396fde15fe670a151eb5a00fbc",
+     "size": 33452,
+     "url": "content/img/logic-a-1-257d7986.webp"
+    },
+    {
+     "path": "img/logic-a-2.webp",
+     "sha256": "d9de8d13675c1e3e73ac214d68220434ba5424944d0572c15975cdc178cd9dc3",
+     "size": 42524,
+     "url": "content/img/logic-a-2-d9de8d13.webp"
+    },
+    {
+     "path": "img/logic-a-3.webp",
+     "sha256": "ffe990622af687a6b90cdb76c95c70e1c1843f624a6869166080c4fa4c74dc3b",
+     "size": 56224,
+     "url": "content/img/logic-a-3-ffe99062.webp"
+    },
+    {
+     "path": "img/logic-a-4.webp",
+     "sha256": "d1ca403969f66800216f88d380b03530a5e6391fdde40270d8ac784d88f79560",
+     "size": 52900,
+     "url": "content/img/logic-a-4-d1ca4039.webp"
+    },
+    {
+     "path": "img/logic-a-5.webp",
+     "sha256": "1f7ba9f844882e760c25f6d6bdf713dd4c7196c379773b0a90f010176610308f",
+     "size": 23778,
+     "url": "content/img/logic-a-5-1f7ba9f8.webp"
+    },
+    {
+     "path": "img/logic-p-1.webp",
+     "sha256": "d97931027a586f5832cfaf73e7bed3107a38def3efd6ddf7098df640eb0f0377",
+     "size": 42130,
+     "url": "content/img/logic-p-1-d9793102.webp"
+    }
+   ]
+  },
+  {
+   "id": "materials/it",
+   "title": "Материалы к сессии: Информационные технологии в юридической деятельности",
+   "files": [
+    {
+     "path": "docs/it-a.json",
+     "sha256": "7e2ccc9b90da95fc8ced60c8203c41c9a89b7ab0b5b29c6eeb86c205258a1801",
+     "size": 157428,
+     "url": "content/docs/it-a-7e2ccc9b.json"
+    },
+    {
+     "path": "docs/it-p.json",
+     "sha256": "bfa1e716d0296c95bea49c01ea61edcec21ef318849d43977f3653379ce5b00a",
+     "size": 55920,
+     "url": "content/docs/it-p-bfa1e716.json"
+    }
+   ]
+  },
+  {
+   "id": "images/it",
+   "title": "Рисунки: Информационные технологии в юридической деятельности",
+   "files": [
+    {
+     "path": "img/it-p-1.webp",
+     "sha256": "ba9b062dfc7d4e9f5cfdcf1e835fef330fb2aad9bf9987efb676449078d7697c",
+     "size": 12102,
+     "url": "content/img/it-p-1-ba9b062d.webp"
+    },
+    {
+     "path": "img/it-p-10.webp",
+     "sha256": "e653457b75d7bbf4ff1c4e397194a9ff0fcc16e8538b57b1b6f45986e33df544",
+     "size": 28704,
+     "url": "content/img/it-p-10-e653457b.webp"
+    },
+    {
+     "path": "img/it-p-2.webp",
+     "sha256": "dba704bea6e2b443285adac869d3a187bcb9a9f9f76b970a34ab618fbfd8d710",
+     "size": 29584,
+     "url": "content/img/it-p-2-dba704be.webp"
+    },
+    {
+     "path": "img/it-p-3.webp",
+     "sha256": "675768b7aa773c238eb2ab2eed13c3e35b6a7849a1c5d33ac907f01978333e49",
+     "size": 10764,
+     "url": "content/img/it-p-3-675768b7.webp"
+    },
+    {
+     "path": "img/it-p-4.webp",
+     "sha256": "4197bfa3e9568f04a0e0311b0c4e0de0e32ef4c8351212d50f473a361e93c040",
+     "size": 20032,
+     "url": "content/img/it-p-4-4197bfa3.webp"
+    },
+    {
+     "path": "img/it-p-5.webp",
+     "sha256": "6e2f3e73bf4e22d9b9d9a1079edc4e4ef6deb4a6f095d5eb9001a922e4dcf10e",
+     "size": 12130,
+     "url": "content/img/it-p-5-6e2f3e73.webp"
+    },
+    {
+     "path": "img/it-p-6.webp",
+     "sha256": "c73d7001720f587fc25c086187c56be483c19810884919f4b8dfb8ff29bdb113",
+     "size": 26354,
+     "url": "content/img/it-p-6-c73d7001.webp"
+    },
+    {
+     "path": "img/it-p-7.webp",
+     "sha256": "9a2f7802ea418543e8fd1d66c2799b23bddb89d6a5c58d85e830c165f97b3ca5",
+     "size": 7996,
+     "url": "content/img/it-p-7-9a2f7802.webp"
+    },
+    {
+     "path": "img/it-p-8.webp",
+     "sha256": "a658c3ac6cb3c7d3821bf39e0587aefc17a375aa34da19ba341230ac959fdf81",
+     "size": 8318,
+     "url": "content/img/it-p-8-a658c3ac.webp"
+    },
+    {
+     "path": "img/it-p-9.webp",
+     "sha256": "2513175915a9d3ae9fa09e4760fe748104eda807b8eb571034586310df8c03cd",
+     "size": 19786,
+     "url": "content/img/it-p-9-25131759.webp"
+    }
+   ]
+  },
+  {
+   "id": "materials/lang",
+   "title": "Материалы к сессии: Иностранный язык",
+   "files": [
+    {
+     "path": "docs/lang-a.json",
+     "sha256": "f7c7e2f65911223e730770fbb79d0ab812d9c62e9c0ccc1c8330ff37a3839749",
+     "size": 176805,
+     "url": "content/docs/lang-a-f7c7e2f6.json"
+    },
+    {
+     "path": "docs/lang-p.json",
+     "sha256": "9436e313701df16f1fe4205ec6474e9379dc0694820b1e6be9b73f6ba52d8d7b",
+     "size": 107271,
+     "url": "content/docs/lang-p-9436e313.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/eios",
+   "title": "Материалы к сессии: Организация работы в ЭИОС и ЭБС",
+   "files": [
+    {
+     "path": "docs/eios-a.json",
+     "sha256": "21f812373972106b23ff5960aa2dac8390b2e256d9981569b69041660bec5148",
+     "size": 61162,
+     "url": "content/docs/eios-a-21f81237.json"
+    },
+    {
+     "path": "docs/eios-p.json",
+     "sha256": "4f855c4e8f0601be92b089dde4c91df2258cf5e98d6a50670f6b682eaeca6802",
+     "size": 47576,
+     "url": "content/docs/eios-p-4f855c4e.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/nir",
+   "title": "Материалы к сессии: Организация научно-исследовательской работы",
+   "files": [
+    {
+     "path": "docs/nir-a.json",
+     "sha256": "618b24122cb7a82c2c5213d2a9b6fe9db6c0ffb1260a3f3f4f8bbd8c98eb79bc",
+     "size": 85250,
+     "url": "content/docs/nir-a-618b2412.json"
+    },
+    {
+     "path": "docs/nir-p.json",
+     "sha256": "4fc701c884484c4a66d0a2408f6043ade000c73836cd280ee2ab54f3b4c511b2",
+     "size": 107328,
+     "url": "content/docs/nir-p-4fc701c8.json"
+    }
+   ]
+  },
+  {
+   "id": "images/nir",
+   "title": "Рисунки: Организация научно-исследовательской работы",
+   "files": [
+    {
+     "path": "img/nir-p-1.webp",
+     "sha256": "77fd10c0c5716d60dcc2b1c0cd2efd9475757125df2f505060ff0b2df85fde93",
+     "size": 17258,
+     "url": "content/img/nir-p-1-77fd10c0.webp"
+    }
+   ]
+  },
+  {
+   "id": "lectures/gp",
+   "title": "Конспекты: Гражданское право",
+   "files": [
+    {
+     "path": "docs/gp-l1.json",
+     "sha256": "5e31d56dfc665e3a994e3cc7358311e209f24fcd938caf45555f55ceb3435a81",
+     "size": 38812,
+     "url": "content/docs/gp-l1-5e31d56d.json"
+    },
+    {
+     "path": "docs/gp-l2.json",
+     "sha256": "cfae075331004c336882856da81629d737f6bbba4213b0c48c82f79a5d5a04cd",
+     "size": 35628,
+     "url": "content/docs/gp-l2-cfae0753.json"
+    },
+    {
+     "path": "docs/gp-l3.json",
+     "sha256": "fa6ad5f3e58b7892d95f16c3acb2edf6e24fcc38c54e82dddf4bc715c51d40c8",
+     "size": 47171,
+     "url": "content/docs/gp-l3-fa6ad5f3.json"
+    },
+    {
+     "path": "docs/gp-l4.json",
+     "sha256": "e02e79ea0064f195a310ac1fcc63e1a5c8a8bf8af45d2df52337338688b3f69f",
+     "size": 52670,
+     "url": "content/docs/gp-l4-e02e79ea.json"
+    },
+    {
+     "path": "docs/gp-l5.json",
+     "sha256": "b41376b4934d21281b1e19275ef6567cd69a1f9a9a4c864c515e6bafce1b9d7d",
+     "size": 47794,
+     "url": "content/docs/gp-l5-b41376b4.json"
+    },
+    {
+     "path": "docs/gp-l6.json",
+     "sha256": "c5b91426e43d4f1cd35a56d0b641cfb5310bfc9d0d07b7c6156cd7d90ec6058b",
+     "size": 59940,
+     "url": "content/docs/gp-l6-c5b91426.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/hist",
+   "title": "Конспекты: История России",
+   "files": [
+    {
+     "path": "docs/hist-l1.json",
+     "sha256": "21ea37b06fb32682379387187e9e6f13bc2724614a06ca4c894e64a2703338d3",
+     "size": 44450,
+     "url": "content/docs/hist-l1-21ea37b0.json"
+    },
+    {
+     "path": "docs/hist-l2.json",
+     "sha256": "d19425b6dd9aff1628ee4037d07502cc7eec266a7fcc7ca631c2c48f2cdf0f9d",
+     "size": 62914,
+     "url": "content/docs/hist-l2-d19425b6.json"
+    },
+    {
+     "path": "docs/hist-l3.json",
+     "sha256": "12007aa651f1dfde247d3054396bbea3df89c671295b43dad5b35e236eff1516",
+     "size": 51183,
+     "url": "content/docs/hist-l3-12007aa6.json"
+    },
+    {
+     "path": "docs/hist-l4.json",
+     "sha256": "f0bd97641a092b61f09d16d075c624da0c768085eba3442ec85603f31e9f4ae3",
+     "size": 36596,
+     "url": "content/docs/hist-l4-f0bd9764.json"
+    },
+    {
+     "path": "docs/hist-l5.json",
+     "sha256": "9b39841e348197d0c4cfe98d46f1ce3f981ecc2e069f3f9c99dec7faf47b7a7b",
+     "size": 29246,
+     "url": "content/docs/hist-l5-9b39841e.json"
+    }
+   ]
+  },
+  {
+   "id": "materials/hist",
+   "title": "Материалы к сессии: История России",
+   "files": [
+    {
+     "path": "docs/hist-a.json",
+     "sha256": "c9cc93ab377e3107c788b8a2f56d4990d7870b128a782c0691a29d13b8e9048a",
+     "size": 102850,
+     "url": "content/docs/hist-a-c9cc93ab.json"
+    },
+    {
+     "path": "docs/hist-p.json",
+     "sha256": "f97ec59c72defba7ce4113d568d38c604461e9dfe917d53e072d07bfe58424e4",
+     "size": 380304,
+     "url": "content/docs/hist-p-f97ec59c.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/polit",
+   "title": "Конспекты: Политология",
+   "files": [
+    {
+     "path": "docs/polit-l1.json",
+     "sha256": "b1acb71642ad0d741648a5040e5248f4989b111653394ad471daa216e13ea01a",
+     "size": 38850,
+     "url": "content/docs/polit-l1-b1acb716.json"
+    },
+    {
+     "path": "docs/polit-l2.json",
+     "sha256": "18d23e2edd5bee7843e938b8fc34aa5fd44b006086550af98c0136df6b71bedf",
+     "size": 20853,
+     "url": "content/docs/polit-l2-18d23e2e.json"
+    }
+   ]
+  },
+  {
+   "id": "cards",
+   "title": "Карточки",
+   "files": [
+    {
+     "path": "cards.json",
+     "sha256": "a6278538d8dee4d5162908bb9ed86eba048daba2e4c50f5acaf9d84307cde7db",
+     "size": 147202,
+     "url": "content/cards-a6278538.json"
+    }
+   ]
+  },
+  {
+   "id": "cases",
+   "title": "Казусы",
+   "files": [
+    {
+     "path": "cases.json",
+     "sha256": "ac464bfaf17c28d244a57537412f0a1b672a8cc3ed139a28f68cf243e684adbd",
+     "size": 933238,
+     "url": "content/cases-ac464bfa.json"
+    }
+   ]
+  },
+  {
+   "id": "session",
+   "title": "Расписание и даты сессии",
+   "files": [
+    {
+     "path": "session.json",
+     "sha256": "8facb465c8adcb043ae8b10195fe6f203dac758dfcd51236a8b10eb28f5f93d2",
+     "size": 7520,
+     "url": "content/session-8facb465.json"
+    }
+   ]
+  }
+ ]
+}
