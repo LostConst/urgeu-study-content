@@ -1,7 +1,7 @@
 {
  "format": 1,
- "contentVersion": 6,
- "publishedAt": "2026-11-30T08:46:59+03:00",
+ "contentVersion": 7,
+ "publishedAt": "2026-11-30T16:43:16+03:00",
  "minAppVersion": 6,
  "sections": [
   {
@@ -10,9 +10,9 @@
    "files": [
     {
      "path": "subjects.json",
-     "sha256": "dcc69b4ebcfdfa06dbf1ce84683e9096038f82461aa5ce3e6be14563578f622d",
-     "size": 10861,
-     "url": "content/subjects-dcc69b4e.json"
+     "sha256": "89ca5d04a4c8ef6b7ec18806fb4ae3a2e7d797f1f9d564f5eb1b215fc719c906",
+     "size": 13110,
+     "url": "content/subjects-89ca5d04.json"
     }
    ]
   },
@@ -257,6 +257,54 @@
    ]
   },
   {
+   "id": "lectures/logic",
+   "title": "Конспекты: Логика",
+   "files": [
+    {
+     "path": "docs/logic-l1.json",
+     "sha256": "c0735df0a5838e115da09b20cec3fe7b465d9be7a4e498eeddba55116717db36",
+     "size": 32807,
+     "url": "content/docs/logic-l1-c0735df0.json"
+    },
+    {
+     "path": "docs/logic-l2.json",
+     "sha256": "0ae7ffcae0e80866e3406b718a463f66f8b965d30c6ffefbb98c74e3a7397965",
+     "size": 19990,
+     "url": "content/docs/logic-l2-0ae7ffca.json"
+    },
+    {
+     "path": "docs/logic-l3.json",
+     "sha256": "d14fcf31bdbd7edde2f421660c032130a46d62dc183a935d927035b0a90521d7",
+     "size": 30496,
+     "url": "content/docs/logic-l3-d14fcf31.json"
+    },
+    {
+     "path": "docs/logic-l4.json",
+     "sha256": "56a241c742e35ba3a775de845c638ede0970eb1326a666fe7f4d09ef5909f0a4",
+     "size": 24641,
+     "url": "content/docs/logic-l4-56a241c7.json"
+    },
+    {
+     "path": "docs/logic-l5.json",
+     "sha256": "430d82cdfd259b2df678853f48bf8c883770cad8a87d747b2c8a856e9f9cfe83",
+     "size": 23186,
+     "url": "content/docs/logic-l5-430d82cd.json"
+    },
+    {
+     "path": "docs/logic-l6.json",
+     "sha256": "7c40ae8cb4f80da7d2a17766f91bbfa2c38801f71401edf3d390051a31cd7fe8",
+     "size": 25871,
+     "url": "content/docs/logic-l6-7c40ae8c.json"
+    },
+    {
+     "path": "docs/logic-l7.json",
+     "sha256": "7abb61cee0a8423978f1a71d5d092849e24d7e27af175afcb185b16ddd1e4f9f",
+     "size": 19241,
+     "url": "content/docs/logic-l7-7abb61ce.json"
+    }
+   ]
+  },
+  {
    "id": "materials/logic",
    "title": "Материалы к сессии: Логика",
    "files": [
@@ -419,6 +467,18 @@
    ]
   },
   {
+   "id": "lectures/eios",
+   "title": "Конспекты: Организация работы в ЭИОС и ЭБС",
+   "files": [
+    {
+     "path": "docs/eios-l1.json",
+     "sha256": "1da4aa2d5f4734d0bfacaf214d08a0eb6367be708637d6f90805d08c9ca9344f",
+     "size": 24122,
+     "url": "content/docs/eios-l1-1da4aa2d.json"
+    }
+   ]
+  },
+  {
    "id": "materials/eios",
    "title": "Материалы к сессии: Организация работы в ЭИОС и ЭБС",
    "files": [
@@ -433,6 +493,42 @@
      "sha256": "700a554ae62e73e626810c589b23d3b1f13698a73831e6577fc17893604d884c",
      "size": 47562,
      "url": "content/docs/eios-p-700a554a.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/nir",
+   "title": "Конспекты: Организация научно-исследовательской работы",
+   "files": [
+    {
+     "path": "docs/nir-l1.json",
+     "sha256": "716c7a380901ff4d557d0baaf0b441335bb80a6794c3698ae2eb95e9c034ea74",
+     "size": 19233,
+     "url": "content/docs/nir-l1-716c7a38.json"
+    },
+    {
+     "path": "docs/nir-l2.json",
+     "sha256": "786cf4a9da9501f9fead446a9271bc679ee8b4413c7257d60c10080ac9db8157",
+     "size": 16867,
+     "url": "content/docs/nir-l2-786cf4a9.json"
+    },
+    {
+     "path": "docs/nir-l3.json",
+     "sha256": "e911bf8d17c9bad7989ed04733780ed40ff4f8e5b0c1a4cf0ba6b2e9232e4c75",
+     "size": 21965,
+     "url": "content/docs/nir-l3-e911bf8d.json"
+    },
+    {
+     "path": "docs/nir-l4.json",
+     "sha256": "bb9d95b3d91907d20dd0715dc9bfe64706b1b2db69426674c957ea233bb8c316",
+     "size": 17819,
+     "url": "content/docs/nir-l4-bb9d95b3.json"
+    },
+    {
+     "path": "docs/nir-l5.json",
+     "sha256": "33289589631c97833db350078fac7853398ffd3aa424e6d190476ecbf47d6a9e",
+     "size": 20389,
+     "url": "content/docs/nir-l5-33289589.json"
     }
    ]
   },
