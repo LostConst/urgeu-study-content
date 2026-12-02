@@ -1,7 +1,7 @@
 {
  "format": 1,
- "contentVersion": 8,
- "publishedAt": "2026-12-01T09:02:57+03:00",
+ "contentVersion": 9,
+ "publishedAt": "2026-12-02T08:43:23+03:00",
  "minAppVersion": 6,
  "sections": [
   {
@@ -706,9 +706,9 @@
    "files": [
     {
      "path": "session.json",
-     "sha256": "eb78d3a43e942ec0a66f08e096ff81c904c9923d6db191738a95ce77398ffc0e",
-     "size": 13923,
-     "url": "content/session-eb78d3a4.json"
+     "sha256": "018d5411dcdb6fc95ba9722d48f2a4dd74b661b34d0a257b5083ab8eca8fb4c1",
+     "size": 18593,
+     "url": "content/session-018d5411.json"
     }
    ]
   }
@@ -723,188 +723,8 @@
  },
  "changes": {
   "schema": 1,
-  "checkedAt": "2026-12-01T08:58:00+03:00",
+  "checkedAt": "2026-12-02T08:39:00+03:00",
   "changes": [
-   {
-    "id": "2027-01-25-tgp-practice-1",
-    "kind": "schedule",
-    "subject": "tgp",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-25T11:50:00+05:00",
-     "end": "2027-01-25T13:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-27-tgp-practice-1",
-    "kind": "schedule",
-    "subject": "tgp",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-27T10:10:00+05:00",
-     "end": "2027-01-27T11:40:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-27-tgp-practice-2",
-    "kind": "schedule",
-    "subject": "tgp",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-27T11:50:00+05:00",
-     "end": "2027-01-27T13:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-28-tgp-practice-1",
-    "kind": "schedule",
-    "subject": "tgp",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-28T10:10:00+05:00",
-     "end": "2027-01-28T11:40:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-28-tgp-exam-1",
-    "kind": "exam",
-    "subject": "tgp",
-    "what": "new",
-    "title": "Экзамен",
-    "now": {
-     "start": "2027-01-28T11:50:00+05:00",
-     "end": "2027-01-28T13:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-11-logic-practice-1",
-    "kind": "schedule",
-    "subject": "logic",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-11T10:10:00+05:00",
-     "end": "2027-01-11T11:40:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-11-logic-practice-2",
-    "kind": "schedule",
-    "subject": "logic",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-11T11:50:00+05:00",
-     "end": "2027-01-11T13:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-13-logic-practice-1",
-    "kind": "schedule",
-    "subject": "logic",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-13T10:10:00+05:00",
-     "end": "2027-01-13T11:40:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-13-logic-practice-2",
-    "kind": "schedule",
-    "subject": "logic",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-13T11:50:00+05:00",
-     "end": "2027-01-13T13:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-13-logic-credit-1",
-    "kind": "credit",
-    "subject": "logic",
-    "what": "new",
-    "title": "Зачёт",
-    "now": {
-     "start": "2027-01-13T13:50:00+05:00",
-     "end": "2027-01-13T15:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-19-igpzs-lecture-1",
-    "kind": "lecture",
-    "subject": "igpzs",
-    "what": "new",
-    "title": "Лекция",
-    "now": {
-     "start": "2027-01-19T17:10:00+05:00",
-     "end": "2027-01-19T18:40:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-19-igpzs-practice-1",
-    "kind": "schedule",
-    "subject": "igpzs",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-19T18:50:00+05:00",
-     "end": "2027-01-19T20:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-20-igpzs-practice-1",
-    "kind": "schedule",
-    "subject": "igpzs",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-20T17:10:00+05:00",
-     "end": "2027-01-20T18:40:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-20-igpzs-practice-2",
-    "kind": "schedule",
-    "subject": "igpzs",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-20T18:50:00+05:00",
-     "end": "2027-01-20T20:20:00+05:00"
-    },
-    "note": ""
-   },
-   {
-    "id": "2027-01-22-igpzs-practice-1",
-    "kind": "schedule",
-    "subject": "igpzs",
-    "what": "new",
-    "title": "Практика",
-    "now": {
-     "start": "2027-01-22T17:10:00+05:00",
-     "end": "2027-01-22T18:40:00+05:00"
-    },
-    "note": ""
-   },
    {
     "id": "2027-01-22-igpzs-credit-1",
     "kind": "credit",
@@ -964,6 +784,186 @@
      "end": "2027-01-29T17:00:00+05:00"
     },
     "note": ""
+   },
+   {
+    "id": "2027-01-12-lang-practice-1",
+    "kind": "schedule",
+    "subject": "lang",
+    "what": "new",
+    "title": "Иностранный язык, практика",
+    "now": {
+     "start": "2027-01-12T08:30:00+05:00",
+     "end": "2027-01-12T10:00:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-12-lang-practice-2",
+    "kind": "schedule",
+    "subject": "lang",
+    "what": "new",
+    "title": "Иностранный язык, практика",
+    "now": {
+     "start": "2027-01-12T10:10:00+05:00",
+     "end": "2027-01-12T11:40:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-12-hist-lecture-1",
+    "kind": "lecture",
+    "subject": "hist",
+    "what": "new",
+    "title": "История России, лекция",
+    "now": {
+     "start": "2027-01-12T12:10:00+05:00",
+     "end": "2027-01-12T13:40:00+05:00"
+    },
+    "note": "пара 3, время как в ЛК"
+   },
+   {
+    "id": "2027-01-14-hist-lecture-1",
+    "kind": "lecture",
+    "subject": "hist",
+    "what": "new",
+    "title": "История России, лекция",
+    "now": {
+     "start": "2027-01-14T15:30:00+05:00",
+     "end": "2027-01-14T17:00:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-14-hist-practice-1",
+    "kind": "schedule",
+    "subject": "hist",
+    "what": "new",
+    "title": "История России, практика",
+    "now": {
+     "start": "2027-01-14T17:10:00+05:00",
+     "end": "2027-01-14T18:40:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-15-hist-lecture-1",
+    "kind": "lecture",
+    "subject": "hist",
+    "what": "new",
+    "title": "История России, лекция",
+    "now": {
+     "start": "2027-01-15T15:30:00+05:00",
+     "end": "2027-01-15T17:00:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-15-hist-practice-1",
+    "kind": "schedule",
+    "subject": "hist",
+    "what": "new",
+    "title": "История России, практика",
+    "now": {
+     "start": "2027-01-15T17:10:00+05:00",
+     "end": "2027-01-15T18:40:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-19-lang-practice-1",
+    "kind": "schedule",
+    "subject": "lang",
+    "what": "new",
+    "title": "Иностранный язык, практика",
+    "now": {
+     "start": "2027-01-19T12:10:00+05:00",
+     "end": "2027-01-19T13:40:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-19-lang-practice-2",
+    "kind": "schedule",
+    "subject": "lang",
+    "what": "new",
+    "title": "Иностранный язык, практика",
+    "now": {
+     "start": "2027-01-19T13:50:00+05:00",
+     "end": "2027-01-19T15:20:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-20-it-practice-1",
+    "kind": "schedule",
+    "subject": "it",
+    "what": "new",
+    "title": "ИТ, лабораторная",
+    "now": {
+     "start": "2027-01-20T12:10:00+05:00",
+     "end": "2027-01-20T13:40:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-20-it-practice-2",
+    "kind": "schedule",
+    "subject": "it",
+    "what": "new",
+    "title": "ИТ, лабораторная",
+    "now": {
+     "start": "2027-01-20T13:50:00+05:00",
+     "end": "2027-01-20T15:20:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-23-it-practice-1",
+    "kind": "schedule",
+    "subject": "it",
+    "what": "new",
+    "title": "ИТ, лабораторная",
+    "now": {
+     "start": "2027-01-23T10:10:00+05:00",
+     "end": "2027-01-23T11:40:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-23-it-practice-2",
+    "kind": "schedule",
+    "subject": "it",
+    "what": "new",
+    "title": "ИТ, лабораторная",
+    "now": {
+     "start": "2027-01-23T11:50:00+05:00",
+     "end": "2027-01-23T13:20:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-23-it-credit-1",
+    "kind": "credit",
+    "subject": "it",
+    "what": "new",
+    "title": "ИТ, зачёт",
+    "now": {
+     "start": "2027-01-23T13:50:00+05:00",
+     "end": "2027-01-23T15:20:00+05:00"
+    },
+    "note": ""
+   },
+   {
+    "id": "2027-01-26-lang-credit-1",
+    "kind": "credit",
+    "subject": "lang",
+    "what": "new",
+    "title": "Иностранный язык, зачёт",
+    "now": {
+     "start": "2027-01-26T08:30:00+05:00",
+     "end": "2027-01-26T11:40:00+05:00"
+    },
+    "note": "пары 1–2"
    }
   ]
  }
