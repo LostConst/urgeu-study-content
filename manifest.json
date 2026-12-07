@@ -1,7 +1,7 @@
 {
  "format": 1,
- "contentVersion": 10,
- "publishedAt": "2026-12-07T09:25:54+03:00",
+ "contentVersion": 11,
+ "publishedAt": "2026-12-07T09:58:04+03:00",
  "minAppVersion": 6,
  "sections": [
   {
@@ -682,9 +682,39 @@
    "files": [
     {
      "path": "cards.json",
-     "sha256": "084ddef86a4f7051d4adaebfb7c839874f97279ea6ac74bfed19b23988c29e91",
-     "size": 3272553,
-     "url": "content/cards-084ddef8.json"
+     "sha256": "ab81b6f4fd19700e9083413594bbf59072cf589538e06711c8f8b1ed87739dee",
+     "size": 3272959,
+     "url": "content/cards-ab81b6f4.json"
+    }
+   ]
+  },
+  {
+   "id": "card-images",
+   "title": "Рисунки к карточкам",
+   "files": [
+    {
+     "path": "card-img/it-open-29.webp",
+     "sha256": "ef8bf38e7c9b8ead4597c0e62a70a01a34e29cc22e644bb7996159d05ae2b67c",
+     "size": 98494,
+     "url": "content/card-img/it-open-29-ef8bf38e.webp"
+    },
+    {
+     "path": "card-img/it-open-30.webp",
+     "sha256": "616a8e42af4c2fdac601be185998c62d63513dffb93201b87f1ee9e3e3b39267",
+     "size": 142512,
+     "url": "content/card-img/it-open-30-616a8e42.webp"
+    },
+    {
+     "path": "card-img/it-open-6.webp",
+     "sha256": "c2c0f864ac5bb6c2913dbd67b8ccfd59da3e8bf91076c516e9d88e477c855449",
+     "size": 99666,
+     "url": "content/card-img/it-open-6-c2c0f864.webp"
+    },
+    {
+     "path": "card-img/it-open-7.webp",
+     "sha256": "46fd4427442814b5d7c6661fe7121064dc55622329f18aadfc04fcfdabae1c1d",
+     "size": 27398,
+     "url": "content/card-img/it-open-7-46fd4427.webp"
     }
    ]
   },
@@ -714,11 +744,11 @@
   }
  ],
  "app": {
-  "versionCode": 7,
-  "versionName": "1.5",
-  "url": "https://github.com/LostConst/urgeu-study-content/releases/download/app-v1.5/urgeu-study-1.5.apk",
-  "sha256": "90452f17e6cc5e096e0f09390079e0d205501b9194fa6056d5d76091363f9b7d",
-  "size": 6688322,
+  "versionCode": 10,
+  "versionName": "1.6",
+  "url": "https://github.com/LostConst/urgeu-study-content/releases/download/app-v1.6/urgeu-study-1.6.apk",
+  "sha256": "8d8689ef06857efe9dcb40a9200a746a35f7f80793325b6a1d999d37191e7540",
+  "size": 6688854,
   "minVersionCode": 5
  },
  "changes": {
