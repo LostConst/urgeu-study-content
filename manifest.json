@@ -1,7 +1,7 @@
 {
  "format": 1,
- "contentVersion": 11,
- "publishedAt": "2026-12-07T09:58:04+03:00",
+ "contentVersion": 12,
+ "publishedAt": "2026-12-18T02:37:36+03:00",
  "minAppVersion": 6,
  "sections": [
   {
@@ -196,9 +196,9 @@
     },
     {
      "path": "docs/igpzs-p.json",
-     "sha256": "971b2ed7dbcb0ec54cb83dce1f47f108891d5a16cbe44eb1cb31a6e5254ea70b",
-     "size": 171077,
-     "url": "content/docs/igpzs-p-971b2ed7.json"
+     "sha256": "14da9bc85322c783b615e8ff3d2746edf9164c9009951024c09f5d9eb5ddbbb4",
+     "size": 171083,
+     "url": "content/docs/igpzs-p-14da9bc8.json"
     }
    ]
   },
@@ -682,9 +682,9 @@
    "files": [
     {
      "path": "cards.json",
-     "sha256": "ab81b6f4fd19700e9083413594bbf59072cf589538e06711c8f8b1ed87739dee",
-     "size": 3272959,
-     "url": "content/cards-ab81b6f4.json"
+     "sha256": "add338ae4cd373ee2252547924c7afc500099c9b728b18972645c9348b111117",
+     "size": 3272969,
+     "url": "content/cards-add338ae.json"
     }
    ]
   },
@@ -720,13 +720,13 @@
   },
   {
    "id": "cases",
-   "title": "Казусы",
+   "title": "Задачи",
    "files": [
     {
      "path": "cases.json",
-     "sha256": "c9818a72aad361943a55a60f7db44ac25cd4ad577e24bb41a185441f54d1e8b0",
-     "size": 933171,
-     "url": "content/cases-c9818a72.json"
+     "sha256": "eace36486b71d291187f3a131cdbffa6df32c85683063a03edcc112c3827c381",
+     "size": 933181,
+     "url": "content/cases-eace3648.json"
     }
    ]
   },
